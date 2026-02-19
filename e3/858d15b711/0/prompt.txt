@@ -1,0 +1,5 @@
+make a snake game, elegamt
+
+---
+
+allow the snake to pass through walls
